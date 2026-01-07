@@ -1,0 +1,345 @@
+{
+  "product": {
+    "id": "HERITAGE-B17",
+    "name": "Heritage Series B17 All-in-One Functional Trainer with Smith Machine",
+    "brand": "Major Fitness",
+    "series": "Heritage Series",
+    "sku": "MF-B17-2024",
+    "category": "All-in-One Home Gym",
+    "price": {
+      "regular": 2499.00,
+      "sale": 1999.00,
+      "currency": "USD"
+    },
+    "rating": {
+      "average": 4.8,
+      "totalReviews": 256
+    },
+    "availability": {
+      "inStock": true,
+      "stockCount": 45,
+      "leadTime": "Ships within 3-5 business days"
+    },
+    "shipping": {
+      "freeShipping": true,
+      "estimatedDelivery": "7-14 business days",
+      "method": "Freight Delivery"
+    },
+    "warranty": {
+      "frame": "Lifetime",
+      "parts": "3 Years",
+      "labor": "1 Year"
+    },
+    "images": {
+      "main": "images/b17-main.jpg",
+      "gallery": [
+        "images/b17-front.jpg",
+        "images/b17-side.jpg",
+        "images/b17-back.jpg",
+        "images/b17-detail-1.jpg",
+        "images/b17-detail-2.jpg",
+        "images/b17-in-use.jpg"
+      ]
+    },
+    "shortDescription": "Transform your home into a complete gym with the Heritage Series B17. This all-in-one functional trainer combines a Smith machine, cable crossover system, power rack, and more into one space-efficient unit.",
+    "description": "The Major Fitness Heritage Series B17 is the ultimate all-in-one home gym solution designed for serious fitness enthusiasts. This comprehensive system combines a commercial-grade Smith machine with a dual adjustable pulley system, functional trainer, and power rack capabilities. Built with heavy-duty 11-gauge steel construction and featuring a sleek heritage design, the B17 provides gym-quality performance in your home. Whether you're looking to build strength, improve functional fitness, or achieve your bodybuilding goals, the B17 offers over 200+ exercises to target every muscle group.",
+    "features": [
+      {
+        "title": "Smith Machine System",
+        "description": "Linear bearing guided Smith machine with 7-degree angle for natural movement patterns. Includes safety catches and smooth glide technology.",
+        "icon": "smith-icon"
+      },
+      {
+        "title": "Dual Adjustable Pulley System",
+        "description": "Independent 2:1 ratio cable pulleys with 22 adjustable positions for versatile training angles.",
+        "icon": "pulley-icon"
+      },
+      {
+        "title": "Weight Stack Configuration",
+        "description": "Dual 200 lb (90.7 kg) weight stacks providing up to 400 lbs total resistance. Upgradeable to 260 lbs per stack.",
+        "icon": "weight-icon"
+      },
+      {
+        "title": "Multi-Grip Pull-Up Bar",
+        "description": "Integrated multi-grip pull-up station with neutral, wide, and narrow grip positions.",
+        "icon": "pullup-icon"
+      },
+      {
+        "title": "Landmine Attachment",
+        "description": "360-degree rotating landmine post for rotational and functional training movements.",
+        "icon": "landmine-icon"
+      },
+      {
+        "title": "Plate Storage",
+        "description": "Built-in Olympic plate storage pegs on both sides for convenient organization.",
+        "icon": "storage-icon"
+      },
+      {
+        "title": "Commercial Grade Construction",
+        "description": "11-gauge heavy-duty steel frame with powder-coated finish for maximum durability.",
+        "icon": "construction-icon"
+      },
+      {
+        "title": "J-Hooks & Safety Arms",
+        "description": "Heavy-duty J-hooks and safety spotter arms included for barbell exercises.",
+        "icon": "safety-icon"
+      }
+    ],
+    "specifications": {
+      "dimensions": {
+        "assembled": {
+          "length": "83 inches (211 cm)",
+          "width": "73 inches (185 cm)",
+          "height": "91 inches (231 cm)"
+        },
+        "footprint": "42 sq ft (3.9 sq m)",
+        "ceilingRequirement": "Minimum 96 inches (244 cm) ceiling height"
+      },
+      "weight": {
+        "unit": "750 lbs (340 kg)",
+        "shippingWeight": "820 lbs (372 kg)"
+      },
+      "construction": {
+        "frameMaterial": "11-gauge heavy-duty steel",
+        "finish": "Powder-coated matte black",
+        "uprights": "3\" x 3\" (76mm x 76mm) steel tubing",
+        "hardware": "Grade 8 bolts and fasteners"
+      },
+      "weightStacks": {
+        "quantity": 2,
+        "weightPerStack": "200 lbs (90.7 kg)",
+        "totalWeight": "400 lbs (181.4 kg)",
+        "cableRatio": "2:1",
+        "upgradeOption": "Up to 260 lbs per stack"
+      },
+      "smithMachine": {
+        "barWeight": "25 lbs (11.3 kg)",
+        "maxCapacity": "800 lbs (363 kg)",
+        "angle": "7 degrees",
+        "bearingType": "Linear ball bearings",
+        "travelDistance": "Full range"
+      },
+      "pulleys": {
+        "adjustablePositions": 22,
+        "cableType": "Aircraft-grade steel cables",
+        "cableThickness": "4.76mm",
+        "maxPulleyLoad": "400 lbs per side"
+      },
+      "rackSpecifications": {
+        "holeSpacing": "Westside pattern (1\" through bench zone, 2\" elsewhere)",
+        "holeSize": "5/8\" diameter",
+        "jHookCapacity": "1000 lbs",
+        "safetyArmCapacity": "800 lbs"
+      }
+    },
+    "includedAccessories": [
+      {
+        "name": "Lat Pulldown Bar",
+        "quantity": 1,
+        "description": "48\" revolving lat bar with textured grip"
+      },
+      {
+        "name": "Low Row Handle",
+        "quantity": 1,
+        "description": "Double D-handle for seated rows"
+      },
+      {
+        "name": "Tricep Rope",
+        "quantity": 1,
+        "description": "Heavy-duty tricep pushdown rope"
+      },
+      {
+        "name": "Straight Bar",
+        "quantity": 1,
+        "description": "Revolving straight bar attachment"
+      },
+      {
+        "name": "Ankle Strap",
+        "quantity": 2,
+        "description": "Adjustable padded ankle straps"
+      },
+      {
+        "name": "Single Handle",
+        "quantity": 2,
+        "description": "Rubber grip D-handles"
+      },
+      {
+        "name": "J-Hooks",
+        "quantity": 1,
+        "description": "Pair of UHMW-lined J-hooks"
+      },
+      {
+        "name": "Safety Spotter Arms",
+        "quantity": 1,
+        "description": "Pair of 24\" safety arms"
+      },
+      {
+        "name": "Landmine Attachment",
+        "quantity": 1,
+        "description": "360° rotating landmine post"
+      },
+      {
+        "name": "Band Pegs",
+        "quantity": 4,
+        "description": "Resistance band attachment points"
+      }
+    ],
+    "exercises": [
+      "Bench Press (Smith)",
+      "Incline Press",
+      "Decline Press",
+      "Shoulder Press",
+      "Squats (Smith)",
+      "Hack Squats",
+      "Lunges",
+      "Calf Raises",
+      "Lat Pulldowns",
+      "Cable Rows",
+      "Cable Flyes",
+      "Tricep Pushdowns",
+      "Bicep Curls",
+      "Face Pulls",
+      "Cable Crossovers",
+      "Pull-Ups",
+      "Chin-Ups",
+      "Deadlifts",
+      "Shrugs",
+      "Landmine Press",
+      "Landmine Rows",
+      "Wood Chops",
+      "Core Rotations",
+      "Leg Curls",
+      "Hip Abductions",
+      "And 175+ more exercises"
+    ],
+    "optionalAddons": [
+      {
+        "id": "B17-LEG",
+        "name": "Leg Press Attachment",
+        "price": 599.00,
+        "description": "Commercial-grade leg press platform compatible with B17"
+      },
+      {
+        "id": "B17-DIP",
+        "name": "Dip Attachment",
+        "price": 149.00,
+        "description": "Heavy-duty dip handles for chest and tricep training"
+      },
+      {
+        "id": "B17-JAMMER",
+        "name": "Jammer Arms",
+        "price": 349.00,
+        "description": "Pair of adjustable jammer arms for press and row variations"
+      },
+      {
+        "id": "B17-STACK",
+        "name": "Weight Stack Upgrade (per stack)",
+        "price": 199.00,
+        "description": "Upgrade weight stack from 200 lbs to 260 lbs"
+      },
+      {
+        "id": "B17-BENCH",
+        "name": "FID Adjustable Bench",
+        "price": 399.00,
+        "description": "Commercial-grade flat/incline/decline bench"
+      }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "author": "Mike T.",
+        "rating": 5,
+        "date": "2025-12-15",
+        "title": "Best investment for my home gym",
+        "content": "After months of research, I pulled the trigger on the B17 and couldn't be happier. The build quality is exceptional - this thing is a tank. Assembly took about 6 hours with 2 people but the instructions were clear. The Smith machine is incredibly smooth and the cable system rivals commercial equipment.",
+        "verified": true,
+        "helpful": 45
+      },
+      {
+        "id": 2,
+        "author": "Sarah L.",
+        "rating": 5,
+        "date": "2025-11-28",
+        "title": "Replaced my entire gym membership",
+        "content": "I was spending $150/month at a commercial gym and making every excuse not to go. The B17 changed everything. I work out daily now because it's right in my garage. The dual cables and Smith machine combination gives me everything I need.",
+        "verified": true,
+        "helpful": 38
+      },
+      {
+        "id": 3,
+        "author": "James K.",
+        "rating": 4,
+        "date": "2025-11-10",
+        "title": "Great machine, minor assembly challenges",
+        "content": "The B17 is an excellent all-in-one solution. Build quality is top-notch and the weight stacks are smooth. Only reason for 4 stars is the assembly was more challenging than expected - definitely need 2 strong people. Once assembled though, it's perfect.",
+        "verified": true,
+        "helpful": 22
+      },
+      {
+        "id": 4,
+        "author": "David R.",
+        "rating": 5,
+        "date": "2025-10-22",
+        "title": "Commercial quality at home gym price",
+        "content": "I've used commercial functional trainers for years and the B17 stands up to equipment costing 3x as much. The 2:1 pulley ratio gives smooth resistance and the 22 adjustable positions cover every exercise angle imaginable.",
+        "verified": true,
+        "helpful": 31
+      },
+      {
+        "id": 5,
+        "author": "Lisa M.",
+        "rating": 5,
+        "date": "2025-10-05",
+        "title": "Perfect for small spaces",
+        "content": "I was worried about the footprint but the B17 actually takes up less space than having separate machines would. Having the Smith, cables, and rack all in one unit is incredibly space-efficient. Highly recommend!",
+        "verified": true,
+        "helpful": 27
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the minimum ceiling height required?",
+        "answer": "The B17 requires a minimum ceiling height of 96 inches (8 feet). The unit itself is 91 inches tall, allowing for clearance and pull-up movements."
+      },
+      {
+        "question": "How long does assembly take?",
+        "answer": "Assembly typically takes 4-8 hours with 2 people. We recommend having at least 2 adults for safe handling of heavy components. All necessary tools and hardware are included."
+      },
+      {
+        "question": "Can I upgrade the weight stacks later?",
+        "answer": "Yes! The B17 weight stacks can be upgraded from 200 lbs to 260 lbs per stack. Upgrade kits are available as optional add-ons."
+      },
+      {
+        "question": "What type of flooring do I need?",
+        "answer": "We recommend placing the B17 on rubber gym flooring or horse stall mats (at least 3/4\" thick) to protect your floor and provide stability. The unit should be placed on a flat, level surface."
+      },
+      {
+        "question": "Is the Smith machine bar counterbalanced?",
+        "answer": "The Smith bar weighs approximately 25 lbs and runs on linear bearings for smooth operation. While not fully counterbalanced, the bearing system makes the bar feel lighter during use."
+      },
+      {
+        "question": "Can I use Olympic plates with this machine?",
+        "answer": "Yes, the B17 is compatible with standard Olympic plates (2\" hole). The weight storage pegs accommodate Olympic plates for convenient storage."
+      },
+      {
+        "question": "What is included with the B17?",
+        "answer": "The B17 comes with a comprehensive accessory package including: lat bar, low row handle, tricep rope, straight bar, ankle straps, D-handles, J-hooks, safety arms, landmine attachment, and band pegs."
+      },
+      {
+        "question": "Does Major Fitness offer installation services?",
+        "answer": "Currently, professional installation is not offered directly. However, the detailed instruction manual and online video tutorials make self-assembly manageable. Many customers hire local handymen for assistance."
+      }
+    ],
+    "badges": [
+      "Free Shipping",
+      "Lifetime Frame Warranty",
+      "30-Day Return Policy",
+      "USA Based Support"
+    ],
+    "seo": {
+      "title": "Heritage Series B17 All-in-One Functional Trainer | Major Fitness",
+      "metaDescription": "Transform your home gym with the Major Fitness Heritage B17 - featuring Smith machine, dual cable system, and 200+ exercises. Free shipping & lifetime warranty.",
+      "keywords": ["functional trainer", "smith machine", "home gym", "all-in-one gym", "cable crossover", "Major Fitness", "Heritage B17", "power rack"]
+    }
+  }
+}
